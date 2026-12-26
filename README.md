@@ -1,55 +1,14 @@
-<div align="center">
-
 # Java Multicast Group Chat
 
-Java networking project for multicast-based group chat.
+Java example of group messaging with UDP multicast sockets.
 
-![Java](https://img.shields.io/badge/Java-007396)
+Open two terminals and use the same multicast address and port in both. The current source sets the multicast TTL to zero, so the example runs on one host.
 
-[Repository](https://github.com/theadhithyankr/java-multicast-group-chat)
+## Run locally
 
-</div>
-
-## Overview
-
-Java Multicast Group Chat is a networking project in the TheAdhithyanKR/java-multicast-group-chat repository. Java multicast socket chat app for real-time group messaging on a local network.
-
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
-
-## Key Features
-
-- Multicast group communication workflow
-- Java source structure for socket-based chat
-- Command-line oriented local execution path
-- Clear demonstration of networking fundamentals
-
-## Tech Stack
-
-- Java
-
-## Project Structure
-
-```text
-.
-|-- README.md
-|-- src/GroupChat.class
-|-- src/GroupChat.java
+```sh
+javac -d out src/GroupChat.java
+java -cp out GroupChat 230.0.0.1 4446
 ```
 
-## Setup
-
-```bash
-javac src/GroupChat.java
-java <MainClass>
-```
-
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around networking
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/java-multicast-group-chat](https://github.com/theadhithyankr/java-multicast-group-chat)
+Enter a display name and type a message. Use `Exit` to leave.
